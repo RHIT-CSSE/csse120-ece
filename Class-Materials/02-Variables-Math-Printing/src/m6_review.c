@@ -137,15 +137,28 @@ int main(void) {
     // -------------------------------------------------------------------------
     // TODO: 6.
     //   Ensure that no yellow TODO markers remain,
-    //   then verify that your code works from the Unix command line:
-    //      edu_unit m6.lua
+    //   verify that your code works.
     //  _
-    //   If every test succeeds, submit your solution file to Gradescope as
-    //   demonstrated by your instructor:
-    //      m6_review.c
+    //   If you've completed all of the modules, submit your code to Gradescope
+    //   as demonstrated by your instructor.
     //  _
-    //   Upload the .c source file, not the compiled .bin file.
+    //   If you've set up a personal repo, maybe commit and push your work now.
+    //   Pushing is optional; Gradescope is where you submit your work.
+    //  _
+    //   From the Unix command line:
+    //      git add m6_review.c
+    //      git commit -m "progress on m6"
+    //      git push
     // -------------------------------------------------------------------------
 
     return 0;
 }
+
+/*
+Compile and run from the Unix command line:
+  clang m6_review.c -lm -o m6_review.bin
+  ./m6_review.bin
+
+Unit tests for this module live in m6.lua. Run them from this directory:
+  edu_unit m6.lua
+*/

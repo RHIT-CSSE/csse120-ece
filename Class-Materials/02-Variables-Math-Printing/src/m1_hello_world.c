@@ -37,6 +37,9 @@ int main(void) {
 //       clang m1_hello_world.c -o m1_hello_world.bin
 //       ./m1_hello_world.bin
 //
+//   Unit tests for this module live in m1.lua. Run them from this directory:
+//       edu_unit m1.lua
+//
 //   Confirm that you see the program output in the terminal.
 //   We call this the CONSOLE.
 // -----------------------------------------------------------------------------

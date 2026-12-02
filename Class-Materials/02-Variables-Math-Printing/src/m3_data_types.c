@@ -116,7 +116,8 @@ int main(void) {
     //   Ensure all TODOs are done.
     //   Compile and run one more time.
     //  _
-    //   Then COMMIT and PUSH your work from the Unix command line:
+    //   Pushing is optional. If you've set up a personal repo, maybe commit
+    //   and push your work now:
     //      git add m3_data_types.c
     //      git commit -m "progress on m3"
     //      git push
@@ -133,4 +134,7 @@ int main(void) {
 Compile and run from the Unix command line:
   clang m3_data_types.c -o m3_data_types.bin
   ./m3_data_types.bin
+
+Unit tests for this module live in m3.lua. Run them from this directory:
+  edu_unit m3.lua
 */

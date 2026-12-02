@@ -3,7 +3,7 @@ Examples and exploration of values, variables, assignment statements, basic
 mathematical operators, and expressions.
 
 Also includes instructions on completing TODO items, and the
-Git operations COMMIT and PUSH.
+Optional Git operations COMMIT and PUSH.
 */
 
 #include <math.h>
@@ -124,7 +124,8 @@ int main(void) {
     //      m2_variables_and_expressions.c
     //   is now shown as changed in source control.
     //  _
-    //   COMMIT and PUSH your work from the Unix command line:
+    //   Pushing is optional. If you've set up a personal repo for this course,
+    //   maybe commit and push your work now:
     //     1. Stage your file:
     //          git add m2_variables_and_expressions.c
     //  _
@@ -134,15 +135,8 @@ int main(void) {
     //     3. Push to GitHub:
     //          git push
     //  _
-    //   COMMIT adds the changed work to version control on your COMPUTER.
-    //   This creates a local checkpoint.
-    //  _
-    //   PUSH sends that checkpoint to your remote repository in the cloud.
-    //  _
-    //   Always PUSH (in addition to COMMIT) so your work is backed up.
-    //  _
-    //   You can COMMIT and PUSH as often as you like.
-    //   DO IT FREQUENTLY - AT LEAST once per module.
+    //   COMMIT makes a local checkpoint. PUSH sends it to your remote repo.
+    //   Neither is required; Gradescope is where you submit your work.
     // -------------------------------------------------------------------------
 
     return 0;
@@ -152,4 +146,7 @@ int main(void) {
 Compile and run from the Unix command line:
   clang m2_variables_and_expressions.c -lm -o m2_variables_and_expressions.bin
   ./m2_variables_and_expressions.bin
+
+Unit tests for this module live in m2.lua. Run them from this directory:
+  edu_unit m2.lua
 */

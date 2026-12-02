@@ -50,7 +50,10 @@ int main(void) {
     // -------------------------------------------------------------------------
     // TODO: 5.
     //   Ensure that no yellow TODO markers remain,
-    //   verify that your code works, then COMMIT and PUSH your work as before.
+    //   verify that your code works.
+    //  _
+    //   If you've set up a personal repo, maybe commit and push your work now.
+    //   Pushing is optional; Gradescope is where you submit your work.
     //  _
     //   From the Unix command line:
     //      git add m5_math_library.c
@@ -66,4 +69,7 @@ Compile and run from the Unix command line:
   Note: the -lm part links the math library.
   clang m5_math_library.c -lm -o m5_math_library.bin
   ./m5_math_library.bin
+
+Unit tests for this module live in m5.lua. Run them from this directory:
+  edu_unit m5.lua
 */

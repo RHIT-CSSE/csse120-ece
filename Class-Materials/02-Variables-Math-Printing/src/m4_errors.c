@@ -89,6 +89,11 @@ int main(void) {
     // printf("\n");
     // printf("_TODO 4_\n");
 
+    // char phrase[] = "computer";
+    // printf("The 5th character in the string is %c\n", phrase[4]);
+    // int bad_index = 100000000;
+    // printf("The last character in the string is %c\n", phrase[bad_index]);
+
     // char s[] = "a string;
     // int num = 5;
 
@@ -101,8 +106,10 @@ int main(void) {
     // -------------------------------------------------------------------------
     // TODO: 5.
     //   Ensure that no yellow TODO markers remain,
-    //   verify that the code compiles and runs without errors,
-    //   then COMMIT and PUSH your work.
+    //   verify that the code compiles and runs without errors.
+    //  _
+    //   If you've set up a personal repo, maybe commit and push your work now.
+    //   Pushing is optional; Gradescope is where you submit your work.
     //  _
     //   From the Unix command line:
     //      git add m4_errors.c
@@ -117,4 +124,7 @@ int main(void) {
 Compile and run from the Unix command line:
   clang m4_errors.c -o m4_errors.bin
   ./m4_errors.bin
+
+Unit tests for this module live in m4.lua. Run them from this directory:
+  edu_unit m4.lua
 */
