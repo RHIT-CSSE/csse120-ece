@@ -1,0 +1,5 @@
+# Compiled binaries (clang ... -o foo.bin)
+*.bin
+
+# edu_unit regenerates these on each run
+out/
