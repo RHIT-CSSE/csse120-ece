@@ -1,0 +1,42 @@
+-- m4_summing: summing with for loops. Absolute tolerance for the double
+-- results, matching the old test suite.
+local spec = require "specops"
+spec:floatPrecision(1e-6)
+
+compiler("clang")
+require_package("clang")
+
+local cosines = spec:testCase("m4_summing.c", "sum_cosines")
+cosines:percentPassPoints(1.5)
+cosines:expect(3):equals(0.134162972720552)
+cosines:expect(4):equals(-0.5194806481430599)
+cosines:expect(0):equals(1.0)
+cosines:expect(10):equals(-0.4174477464559059)
+cosines:expect(100):equals(0.46771139176960863)
+cosines:expect(82397):equals(0.300867198329723)
+
+local more = spec:testCase("m4_summing.c", "sum_more_cosines")
+more:percentPassPoints(2)
+more:expect(0, 3):equals(0.134162972720552)
+more:expect(-4, 1):equals(0.02082165772507949)
+more:expect(0, 0):equals(1.0)
+more:expect(-10, -10):equals(-0.8390715290764524)
+more:expect(9, 9):equals(-0.9111302618846769)
+more:expect(-100, -40):equals(-1.047717884828426)
+more:expect(40, 100):equals(-1.0477178848284256)
+more:expect(-100, 40):equals(0.3162026067153819)
+more:expect(-99, 40):equals(-0.5461162655723022)
+more:expect(-100, 39):equals(0.9831406683676438)
+more:expect(-101, 41):equals(0.2208681989797162)
+more:expect(-99, 39):equals(0.12082179607995974)
+
+local disjoint = spec:testCase("m4_summing.c", "sum_disjoint_cosines")
+disjoint:percentPassPoints(1.5)
+disjoint:expect(3):equals(-0.7677591615200344)
+disjoint:expect(4):equals(0.3047999217260998)
+disjoint:expect(2):equals(1.7143443205709776)
+disjoint:expect(1):equals(1.6644577751891372)
+disjoint:expect(10):equals(-0.06284351210035333)
+disjoint:expect(13):equals(2.5843540387272155)
+disjoint:expect(25):equals(0.023883656019542232)
+disjoint:expect(100):equals(-0.016487812323847606)
